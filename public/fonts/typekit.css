@@ -1,0 +1,20 @@
+/* Halyard variable fonts, self-hosted for the local replica of oryzo.ai (originally served by Adobe Typekit). */
+@font-face {
+  font-family: "halyard-text-variable";
+  src: url("/fonts/halyard-text-variable.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 100 800;
+  font-stretch: normal;
+}
+@font-face {
+  font-family: "halyard-display-variable";
+  src: url("/fonts/halyard-display-variable.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: normal;
+}
+
+.tk-halyard-text-variable { font-family: "halyard-text-variable", sans-serif; }
+.tk-halyard-display-variable { font-family: "halyard-display-variable", sans-serif; }
