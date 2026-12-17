@@ -1,0 +1,13 @@
+{
+  "name": "oryzo-ai-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A self-contained local replica of the ORYZO AI single-page product story.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
