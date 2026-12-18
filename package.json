@@ -2,7 +2,12 @@
   "name": "oryzo-ai-replica",
   "version": "1.0.0",
   "private": true,
-  "description": "A self-contained local replica of the ORYZO AI single-page product story.",
+  "description": "A self-contained browser replica of the ORYZO AI single-page product story.",
+  "homepage": "https://oryzo-ruby.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AisHeon/oryzo.git"
+  },
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js"
